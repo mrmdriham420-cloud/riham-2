@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Course Management</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#1f1f1f;
+color:white;
+}
+
+.container{
+width:95%;
+max-width:1200px;
+margin:30px auto;
+}
+
+h1{
+text-align:center;
+color:#00cfff;
+margin-bottom:25px;
+}
+
+.top{
+margin-bottom:20px;
+}
+
+.top button{
+background:#00bcd4;
+color:white;
+border:none;
+padding:10px 18px;
+border-radius:6px;
+cursor:pointer;
+}
+
+.top button:hover{
+background:#0097a7;
+}
+
+form{
+background:#2b2b2b;
+padding:20px;
+border-radius:10px;
+margin-bottom:30px;
+}
+
+input,
+textarea{
+width:100%;
+padding:12px;
+margin-bottom:15px;
+border:none;
+border-radius:5px;
+font-size:16px;
+}
+
+textarea{
+height:100px;
+resize:none;
+}
+
+form button{
+background:#00bcd4;
+color:white;
+border:none;
+padding:12px 18px;
+border-radius:6px;
+cursor:pointer;
+}
+
+form button:hover{
+background:#0097a7;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+background:#2b2b2b;
+}
+
+th,td{
+padding:12px;
+border:1px solid #444;
+text-align:center;
+}
+
+th{
+background:#00bcd4;
+}
+
+.edit-btn{
+background:orange;
+color:white;
+border:none;
+padding:8px 15px;
+border-radius:5px;
+cursor:pointer;
+margin-right:5px;
+}
+
+.delete-btn{
+background:red;
+color:white;
+border:none;
+padding:8px 15px;
+border-radius:5px;
+cursor:pointer;
+}
+
+.edit-btn:hover{
+background:darkorange;
+}
+
+.delete-btn:hover{
+background:darkred;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Course Management</h1>
+
+<div class="top">
+
+<button onclick="location.href='admin.html'">
+⬅ Dashboard
+</button>
+
+</div>
+
+<form id="courseForm">
+
+<input
+type="text"
+id="name"
+placeholder="Course Name"
+required
+>
+
+<input
+type="text"
+id="teacher"
+placeholder="Teacher Name"
+required
+>
+
+<input
+type="number"
+id="credits"
+placeholder="Course Credits"
+required
+>
+
+<textarea
+id="description"
+placeholder="Course Description"
+required
+></textarea>
+
+<button type="submit">
+Save Course
+</button>
+
+</form>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Course</th>
+<th>Teacher</th>
+<th>Credits</th>
+<th>Action</th>
+
+</tr>
+
+</thead>
+
+<tbody id="courseTable">
+
+</tbody>
+
+</table>
+
+</div>
+
+<script src="courses-admin.js"></script>
+
+</body>
+</html>

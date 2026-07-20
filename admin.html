@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SmartLearning Admin</title>
+
+
+<link rel="stylesheet" 
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+<link rel="stylesheet" href="admin.css">
+
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+<!-- Sidebar -->
+
+<div class="sidebar">
+
+
+<h2>
+SmartLearning
+</h2>
+
+
+<ul>
+
+
+<li>
+<a href="admin.html" class="active">
+
+<i class="fas fa-home"></i>
+Dashboard
+
+</a>
+</li>
+
+
+
+<li>
+<a href="users.html">
+
+<i class="fas fa-users"></i>
+Users
+
+</a>
+</li>
+
+
+
+<li>
+<a href="courses-admin.html">
+
+<i class="fas fa-book"></i>
+Courses
+
+</a>
+</li>
+
+
+
+<li>
+<a href="messages.html">
+
+<i class="fas fa-envelope"></i>
+Messages
+
+</a>
+</li>
+
+
+
+<li>
+<a href="settings.html">
+
+<i class="fas fa-cog"></i>
+Settings
+
+</a>
+</li>
+
+
+
+<li>
+
+<a href="#" onclick="logoutAdmin()">
+
+<i class="fas fa-right-from-bracket"></i>
+Logout
+
+</a>
+
+</li>
+
+
+</ul>
+
+
+</div>
+
+
+
+
+<!-- Main Content -->
+
+
+<div class="main">
+
+
+<h1>
+Admin Dashboard
+</h1>
+
+
+
+<div class="cards">
+
+
+
+<div class="card"
+onclick="location.href='users.html'">
+
+<i class="fas fa-users"></i>
+
+<h2>
+Total Users
+</h2>
+
+<h3 id="users">
+0
+</h3>
+
+
+</div>
+
+
+
+
+<div class="card"
+onclick="location.href='courses-admin.html'">
+
+
+<i class="fas fa-book"></i>
+
+
+<h2>
+Total Courses
+</h2>
+
+
+<h3 id="courses">
+0
+</h3>
+
+
+</div>
+
+
+
+
+<div class="card"
+onclick="location.href='messages.html'">
+
+
+<i class="fas fa-envelope"></i>
+
+
+<h2>
+Total Messages
+</h2>
+
+
+<h3 id="messages">
+0
+</h3>
+
+
+</div>
+
+
+
+
+<div class="card"
+onclick="location.href='settings.html'">
+
+
+<i class="fas fa-cog"></i>
+
+
+<h2>
+Settings
+</h2>
+
+
+<h3>
+
+<i class="fas fa-arrow-right"></i>
+
+</h3>
+
+
+</div>
+
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+<script src="adminDashboard.js"></script>
+
+
+<script>
+
+
+function logoutAdmin(){
+
+
+localStorage.removeItem("adminToken");
+
+
+alert("Logged Out Successfully");
+
+
+window.location.href="admin-login.html";
+
+
+}
+
+
+</script>
+
+
+
+</body>
+
+</html>

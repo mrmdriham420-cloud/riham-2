@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <title>SmartLearning - Courses</title>
+
+
+  <link rel="stylesheet" href="style.css">
+
+
+  <script src="script.js" defer></script>
+
+
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+</head>
+
+
+<body>
+
+
+  <!-- NAVBAR -->
+
+  <nav class="navbar">
+
+
+    <div class="logo">
+      SmartLearning
+    </div>
+
+
+
+    <ul class="nav-links">
+
+      <li>
+        <a href="index.html">
+          Home
+        </a>
+      </li>
+
+
+      <li>
+        <a href="about.html">
+          About
+        </a>
+      </li>
+
+
+      <li>
+        <a href="courses.html">
+          Courses
+        </a>
+      </li>
+
+
+      <li>
+        <a href="contact.html">
+          Contact
+        </a>
+      </li>
+
+
+      <li>
+        <a href="register.html">
+          Register
+        </a>
+      </li>
+
+
+      <li>
+        <a href="login.html">
+          Login
+        </a>
+      </li>
+
+
+    </ul>
+
+
+
+    <div class="hamburger">
+
+      <span></span>
+      <span></span>
+      <span></span>
+
+    </div>
+
+
+
+  </nav>
+
+
+
+
+
+  <!-- SEARCH + FILTER -->
+
+
+  <section class="course-page">
+
+
+    <div class="course-filter">
+
+
+      <input
+
+      type="text"
+
+      id="search-input"
+
+      placeholder="🔍 Search courses..."
+
+      oninput="filterCourses()"
+
+      >
+
+
+
+      <select
+
+      id="credit-filter"
+
+      onchange="filterCourses()"
+
+      >
+
+
+        <option value="all">
+          All Credits
+        </option>
+
+
+        <option value="1">
+          1 Credit
+        </option>
+
+
+        <option value="2">
+          2 Credits
+        </option>
+
+
+        <option value="3">
+          3 Credits
+        </option>
+
+
+        <option value="4">
+          4 Credits
+        </option>
+
+
+      </select>
+
+
+
+    </div>
+
+
+
+
+
+    <!-- COURSES WILL LOAD HERE -->
+
+
+    <section class="course-container">
+
+
+      <!-- JavaScript will insert courses -->
+
+
+    </section>
+
+
+
+
+  </section>
+
+
+
+
+
+</body>
+
+</html>

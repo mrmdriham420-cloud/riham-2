@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Settings</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="admin.css">
+
+<style>
+.settings-box{
+    background:#fff;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    max-width:700px;
+}
+
+.settings-box h2{
+    margin-bottom:20px;
+}
+
+.form-group{
+    margin-bottom:20px;
+}
+
+.form-group label{
+    display:block;
+    margin-bottom:8px;
+    font-weight:bold;
+}
+
+.form-group input{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:16px;
+}
+
+.save-btn{
+    background:#2563eb;
+    color:#fff;
+    border:none;
+    padding:12px 25px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.save-btn:hover{
+    background:#1d4ed8;
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+<div class="sidebar">
+
+<h2>SmartLearning</h2>
+
+<ul>
+
+<li>
+<a href="admin.html">
+<i class="fas fa-home"></i> Dashboard
+</a>
+</li>
+
+<li>
+<a href="users.html">
+<i class="fas fa-users"></i> Users
+</a>
+</li>
+
+<li>
+<a href="courses-admin.html">
+<i class="fas fa-book"></i> Courses
+</a>
+</li>
+
+<li>
+<a href="messages.html">
+<i class="fas fa-envelope"></i> Messages
+</a>
+</li>
+
+<li>
+<a href="settings.html" class="active">
+<i class="fas fa-cog"></i> Settings
+</a>
+</li>
+
+<li>
+<a href="#" onclick="logoutAdmin()">
+<i class="fas fa-right-from-bracket"></i> Logout
+</a>
+</li>
+
+</ul>
+
+</div>
+
+<div class="main">
+
+<h1>Admin Settings</h1>
+
+<div class="settings-box">
+
+<h2>Change Admin Password</h2>
+
+<form id="settingsForm">
+
+<div class="form-group">
+<label>Current Password</label>
+<input
+type="password"
+id="currentPassword"
+placeholder="Current Password"
+required>
+</div>
+
+<div class="form-group">
+<label>New Password</label>
+<input
+type="password"
+id="newPassword"
+placeholder="New Password"
+required>
+</div>
+
+<div class="form-group">
+<label>Confirm Password</label>
+<input
+type="password"
+id="confirmPassword"
+placeholder="Confirm Password"
+required>
+</div>
+
+<button type="submit" class="save-btn">
+Save Changes
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+if(!localStorage.getItem("adminToken")){
+    alert("Please Login First");
+    window.location.href="admin-login.html";
+}
+
+document.getElementById("settingsForm").addEventListener("submit",function(e){
+
+    e.preventDefault();
+
+    const newPass=document.getElementById("newPassword").value;
+    const confirm=document.getElementById("confirmPassword").value;
+
+    if(newPass!==confirm){
+        alert("Passwords do not match");
+        return;
+    }
+
+    alert("Settings Saved Successfully");
+});
+
+function logoutAdmin(){
+    localStorage.removeItem("adminToken");
+    window.location.href="admin-login.html";
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Admin Dashboard</title>
+
+<link rel="stylesheet" href="admin.css">
+
+<style>
+
+body{
+    background:#f1f5f9;
+    font-family:Arial, sans-serif;
+}
+
+
+h1{
+    margin:20px;
+}
+
+
+.container{
+    display:flex;
+    gap:30px;
+    flex-wrap:wrap;
+    margin:20px;
+}
+
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    width:220px;
+    min-height:180px;
+    text-align:center;
+    box-shadow:0 4px 10px #ddd;
+}
+
+
+.card h2{
+    color:#555;
+}
+
+
+.btn{
+    display:inline-block;
+    background:#2563eb;
+    color:white;
+    padding:12px 20px;
+    border-radius:6px;
+    text-decoration:none;
+    margin-top:10px;
+}
+
+
+.btn:hover{
+    background:#1d4ed8;
+}
+
+
+.count{
+    font-size:32px;
+    font-weight:bold;
+    color:#333;
+}
+
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<h1>Admin Dashboard</h1>
+
+
+
+<div class="container">
+
+
+    <!-- Users -->
+
+    <div class="card">
+
+        <h2>Users</h2>
+
+        <p class="count" id="userCount">0</p>
+
+        <a href="./users.html" class="btn">
+            Manage Users
+        </a>
+
+    </div>
+
+
+
+    <!-- Students -->
+
+    <div class="card">
+
+        <h2>Students</h2>
+
+        <p class="count" id="studentCount">
+            0
+        </p>
+
+    </div>
+
+
+
+    <!-- Courses -->
+
+    <div class="card">
+
+        <h2>Courses</h2>
+
+        <p class="count" id="courseCount">
+            0
+        </p>
+
+    </div>
+
+
+</div>
+
+
+
+<script>
+
+
+function loadDashboard(){
+
+
+    let users =
+    JSON.parse(localStorage.getItem("users")) || [];
+
+
+    let students =
+    JSON.parse(localStorage.getItem("students")) || [];
+
+
+    let courses =
+    JSON.parse(localStorage.getItem("courses")) || [];
+
+
+
+    document.getElementById("userCount").innerText =
+    users.length;
+
+
+
+    document.getElementById("studentCount").innerText =
+    students.length;
+
+
+
+    document.getElementById("courseCount").innerText =
+    courses.length;
+
+
+}
+
+
+
+document.addEventListener(
+"DOMContentLoaded",
+loadDashboard
+);
+
+
+</script>
+
+
+</body>
+
+</html>
+
