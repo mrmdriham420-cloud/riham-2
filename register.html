@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SmartLearning - Register</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <script src="script.js" defer></script>
+
+</head>
+
+<body>
+
+    <!--================ NAVBAR ================-->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            <i class="fas fa-graduation-cap"></i>
+            SmartLearning
+        </div>
+
+        <ul class="nav-links">
+
+            <li><a href="index.html">Home</a></li>
+
+            <li><a href="about.html">About</a></li>
+
+            <li><a href="courses.html">Courses</a></li>
+
+            <li><a href="contact.html">Contact</a></li>
+
+            <li><a href="register.html" class="active">Register</a></li>
+
+            <li><a href="login.html">Login</a></li>
+
+        </ul>
+
+        <div class="hamburger">
+
+            <span></span>
+
+            <span></span>
+
+            <span></span>
+
+        </div>
+
+    </nav>
+
+
+
+    <!--================ REGISTER SECTION ================-->
+
+    <section class="auth-section">
+
+        <div class="auth-container">
+
+            <!-- LEFT -->
+
+            <div class="auth-left">
+
+                <span class="badge">
+                    🚀 Join SmartLearning
+                </span>
+
+                <h1>
+
+                    Create Your
+
+                    <span>Account</span>
+
+                </h1>
+
+                <p>
+
+                    Start your learning journey today.
+
+                    Learn from expert teachers, enroll in premium courses,
+
+                    and build your future with SmartLearning.
+
+                </p>
+
+                <div class="auth-features">
+
+                    <div>
+
+                        <i class="fas fa-check-circle"></i>
+
+                        Unlimited Courses
+
+                    </div>
+
+                    <div>
+
+                        <i class="fas fa-check-circle"></i>
+
+                        Professional Certificates
+
+                    </div>
+
+                    <div>
+
+                        <i class="fas fa-check-circle"></i>
+
+                        Expert Mentors
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- RIGHT -->
+
+            <div class="auth-right">
+
+                <form id="registerForm" onsubmit="registerUser(event)">
+
+                    <h2>Create Account</h2>
+
+                    <p>
+
+                        Fill up the form below
+
+                    </p>
+
+                    <div class="input-box">
+
+                        <i class="fas fa-user"></i>
+
+                        <input
+
+                            type="text"
+
+                            id="register-name"
+
+                            placeholder="Full Name"
+
+                            required>
+
+                    </div>
+
+                    <div class="input-box">
+
+                        <i class="fas fa-envelope"></i>
+
+                        <input
+
+                            type="email"
+
+                            id="register-email"
+
+                            placeholder="Email Address"
+
+                            required>
+
+                    </div>
+
+                    <div class="input-box">
+
+                        <i class="fas fa-lock"></i>
+
+                        <input
+
+                            type="password"
+
+                            id="register-password"
+
+                            placeholder="Password"
+
+                            required>
+
+                    </div>
+
+                    <button class="auth-btn" type="submit">
+
+                        <i class="fas fa-user-plus"></i>
+
+                        Create Account
+
+                    </button>
+
+                    <div class="auth-bottom">
+
+                        Already have an account?
+
+                        <a href="login.html">
+
+                            Login
+
+                        </a>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!--================ FOOTER ================-->
+
+    <footer>
+
+        <h3>SmartLearning</h3>
+
+        <p>
+
+            Empowering students through technology and modern education.
+
+        </p>
+
+        <div class="social">
+
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+
+            <a href="#"><i class="fab fa-instagram"></i></a>
+
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+
+            <a href="#"><i class="fab fa-github"></i></a>
+
+        </div>
+
+        <p class="copy">
+
+            © 2026 SmartLearning Academy. All Rights Reserved.
+
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Users Management</title>
+
+
+<link rel="stylesheet" href="admin.css">
+
+
+<style>
+
+body{
+    background:#f1f5f9;
+    font-family:Arial, sans-serif;
+}
+
+
+
+.back-btn{
+
+    display:inline-block;
+    background:#2563eb;
+    color:white;
+    text-decoration:none;
+    padding:10px 20px;
+    border-radius:6px;
+    font-size:16px;
+    cursor:pointer;
+    margin:20px 0;
+
+}
+
+
+
+.back-btn:hover{
+
+    background:#1d4ed8;
+
+}
+
+
+
+h1{
+
+    margin-bottom:20px;
+
+}
+
+
+
+table{
+
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 4px 10px #ddd;
+
+}
+
+
+
+th{
+
+    background:#2563eb;
+    color:white;
+    padding:15px;
+
+}
+
+
+
+td{
+
+    padding:15px;
+    text-align:center;
+    border-bottom:1px solid #ddd;
+
+}
+
+
+
+.delete-btn{
+
+    background:#dc2626;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:6px;
+    cursor:pointer;
+
+}
+
+
+
+.delete-btn:hover{
+
+    background:#b91c1c;
+
+}
+
+
+</style>
+
+
+</head>
+
+
+
+<body>
+
+
+
+<!-- Back to Admin Dashboard -->
+
+<a href="./admin.html" class="back-btn">
+
+    ← Back
+
+</a>
+
+
+
+
+<h1>
+Users Management
+</h1>
+
+
+
+
+<table>
+
+
+<thead>
+
+<tr>
+
+<th>#</th>
+
+<th>Name</th>
+
+<th>Email</th>
+
+<th>Action</th>
+
+</tr>
+
+</thead>
+
+
+
+<tbody id="userTable">
+
+
+</tbody>
+
+
+
+</table>
+
+
+
+
+<script src="./users.js"></script>
+
+
+
+</body>
+
+
+</html>
