@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 {
   "name": "smart-learning",
   "version": "1.0.0",
@@ -19,3 +20,26 @@
     "nodemon": "^3.1.10"
   }
 }
+=======
+{
+  "name": "smart-learning",
+  "version": "1.0.0",
+  "description": "Smart Learning System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.24.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
+>>>>>>> 1b01f220385f90f3e67c6f419b13f5cc811760d9
